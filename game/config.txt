@@ -1,0 +1,5 @@
+Game_name:宣叙妄响;
+Game_key:1818dd5c760b941;
+Title_img:初始界面.jpg;
+Title_bgm:s_Title.mp3;
+Textbox_theme:imss;
